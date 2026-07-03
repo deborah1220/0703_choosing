@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>캡스톤디자인연수(1차) 음료별 명단</title>
+<style>
+  :root {
+    --bg: #FDF6FA;
+    --ink: #4E4668;
+    --soft: #8B819E;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    font-family: "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", sans-serif;
+    background:
+      radial-gradient(circle at 10% 10%, #EAF6FF 0, transparent 32%),
+      radial-gradient(circle at 90% 15%, #F5E8FA 0, transparent 30%),
+      radial-gradient(circle at 15% 90%, #E8F8EF 0, transparent 30%),
+      var(--bg);
+    color: var(--ink);
+    padding: 34px 40px 40px;
+  }
+
+  header { text-align: center; margin-bottom: 30px; }
+  header h1 {
+    font-size: 44px;
+    font-weight: 800;
+    letter-spacing: 1px;
+  }
+  header .when {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #6B6284;
+    background: rgba(255,255,255,0.85);
+    border-radius: 999px;
+    padding: 8px 26px;
+    box-shadow: 0 4px 14px rgba(185,155,224,0.18);
+  }
+  header .sub { margin-top: 12px; font-size: 19px; color: var(--soft); }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1500px;
+    margin: 0 auto;
+  }
+  @media (max-width: 1100px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 700px)  { .grid { grid-template-columns: 1fr; } }
+
+  .card {
+    border-radius: 24px;
+    padding: 24px 26px 26px;
+    box-shadow: 0 8px 22px rgba(120,100,160,0.14);
+    border: 2px solid rgba(255,255,255,0.9);
+  }
+  .card .head {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 16px;
+  }
+  .card .drink {
+    font-size: 29px;
+    font-weight: 800;
+  }
+  .card .count {
+    font-size: 20px;
+    font-weight: 700;
+    background: rgba(255,255,255,0.85);
+    border-radius: 999px;
+    padding: 4px 16px;
+    color: #6B6284;
+  }
+  .card .people {
+    display: flex; flex-wrap: wrap; gap: 10px;
+  }
+  .card .person {
+    font-size: 25px;
+    font-weight: 700;
+    background: rgba(255,255,255,0.92);
+    border-radius: 14px;
+    padding: 10px 18px;
+    box-shadow: 0 2px 6px rgba(120,100,160,0.10);
+  }
+
+  /* 음료별 파스텔 배경 */
+  .c-jamong  { background: linear-gradient(135deg, #FFE3DC, #FFD3C6); }
+  .c-jamong  .drink { color: #C25E48; }
+  .c-malcha  { background: linear-gradient(135deg, #E2F3D8, #D2ECC3); }
+  .c-malcha  .drink { color: #5D8A45; }
+  .c-choco   { background: linear-gradient(135deg, #F0E0D3, #E7D2BF); }
+  .c-choco   .drink { color: #8A6244; }
+  .c-ame     { background: linear-gradient(135deg, #E9DFD6, #DCCFC2); }
+  .c-ame     .drink { color: #6E5946; }
+  .c-blue    { background: linear-gradient(135deg, #DDEFFB, #C9E4F5); }
+  .c-blue    .drink { color: #3F7AA6; }
+  .c-injeolmi{ background: linear-gradient(135deg, #F7EDD9, #F0E2C4); }
+  .c-injeolmi .drink { color: #A08048; }
+  .c-vanilla { background: linear-gradient(135deg, #FBF3E2, #F5EAD2); }
+  .c-vanilla .drink { color: #B09256; }
+
+  footer { text-align: center; margin-top: 32px; font-size: 16px; color: #C3B8CE; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>캡스톤디자인연수(1차) · 음료별 명단</h1>
+  <div class="when">2026년 7월 3일(금) 15:50 ~ 17:50</div>
+  <div class="sub">내 이름이 있는 음료를 받아 가세요 🧋 (총 23명)</div>
+</header>
+
+<div class="grid">
+
+  <div class="card c-jamong">
+    <div class="head"><span class="drink">🍊 자몽에이드</span><span class="count">7명</span></div>
+    <div class="people">
+      <span class="person">지호영</span><span class="person">정미란</span><span class="person">맹아론</span>
+      <span class="person">안은아</span><span class="person">임태식</span><span class="person">임주희</span>
+      <span class="person">김복례</span>
+    </div>
+  </div>
+
+  <div class="card c-malcha">
+    <div class="head"><span class="drink">🍵 아이스말차라떼</span><span class="count">5명</span></div>
+    <div class="people">
+      <span class="person">권희자</span><span class="person">한선숙</span><span class="person">김진실</span>
+      <span class="person">최현희</span><span class="person">우소영</span>
+    </div>
+  </div>
+
+  <div class="card c-choco">
+    <div class="head"><span class="drink">🍫 아이스초콜렛라떼</span><span class="count">3명</span></div>
+    <div class="people">
+      <span class="person">이경아</span><span class="person">맹정은</span><span class="person">이예지</span>
+    </div>
+  </div>
+
+  <div class="card c-ame">
+    <div class="head"><span class="drink">🧊 아이스아메리카노</span><span class="count">3명</span></div>
+    <div class="people">
+      <span class="person">윤지원</span><span class="person">전형민</span><span class="person">최재연</span>
+    </div>
+  </div>
+
+  <div class="card c-blue">
+    <div class="head"><span class="drink">💙 블루레몬에이드</span><span class="count">3명</span></div>
+    <div class="people">
+      <span class="person">김현화</span><span class="person">서찬원</span><span class="person">송민우</span>
+    </div>
+  </div>
+
+  <div class="card c-injeolmi">
+    <div class="head"><span class="drink">♨️ 핫인절미라떼</span><span class="count">1명</span></div>
+    <div class="people">
+      <span class="person">황유진</span>
+    </div>
+  </div>
+
+  <div class="card c-vanilla">
+    <div class="head"><span class="drink">🍦 아이스바닐라라떼</span><span class="count">1명</span></div>
+    <div class="people">
+      <span class="person">박금주</span>
+    </div>
+  </div>
+
+</div>
+
+<footer>캡스톤디자인연수(1차) · 음료 수령 안내</footer>
+
+</body>
+</html>
